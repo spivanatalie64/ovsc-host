@@ -1,0 +1,11 @@
+[package]
+name = "ovsc-host"
+version = "0.1.0"
+edition = "2024"
+description = "The main Rust host process for The AcreetionOS Code Editor (OVSC)."
+
+[dependencies]
+flatbuffers = "25.12.19"
+git2 = "0.20.4"
+# We will use path dependency for x11aw during local development
+x11aw = { path = "../X11aw" }
